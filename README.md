@@ -1,4 +1,4 @@
-🧩 What is DevOps
+# 🧩 What is DevOps
 
 DevOps is the union of people, process, and products that enables continuous delivery of value to end users.It focuses on improving collaboration, shortening feedback loops, and accelerating delivery through automation and continuous improvement.
 
@@ -16,7 +16,7 @@ Data‑driven decision making
 
 Culture of learning and experimentation
 
-🔄 The DevOps Lifecycle
+# 🔄 The DevOps Lifecycle
 
 DevOps is not a single phase—it is a continuous loop of activities:
 
@@ -40,7 +40,7 @@ Learn – Improve based on feedback
 
 This cycle repeats continuously to optimize flow and reduce waste.
 
-⚙️ People, Process, and Products
+# ⚙️ People, Process, and Products
 
 DevOps transformation requires alignment across three pillars:
 
@@ -68,7 +68,7 @@ Cloud platforms enabling scalable delivery
 
 Version control and CI/CD systems
 
-⏱️ Cycle Time Optimization
+# ⏱️ Cycle Time Optimization
 
 Cycle time represents the total time required to deliver value from idea → production.Reducing cycle time improves agility and responsiveness.
 
@@ -84,7 +84,7 @@ Using small, incremental changes
 
 Monitoring systems to detect issues quickly
 
-🔁 Validated Learning
+# 🔁 Validated Learning
 
 Validated learning is the build → measure → learn feedback loop:
 
@@ -96,7 +96,7 @@ Learn from the results and adjust
 
 This approach reduces risk and ensures decisions are based on evidence rather than assumptions.
 
-🛠️ Azure DevOps vs GitHub
+# 🛠️ Azure DevOps vs GitHub
 
 Both platforms support DevOps practices, but each has strengths:
 
@@ -126,7 +126,7 @@ Dependabot (security & dependency scanning)
 
 Choosing between them depends on team workflows, integration needs, and existing tooling.
 
-📂 Repository Structure
+# 📂 Repository Structure
 
 devops-foundations/
 │
@@ -147,7 +147,7 @@ devops-foundations/
     ├── cycle-time-example.md
     └── feedback-loop-case-study.md
 
-🎯 Purpose of This Repository
+# 🎯 Purpose of This Repository
 
 This repository demonstrates:
 
@@ -163,6 +163,6 @@ Preparation for the AZ‑400 certification
 
 Professional documentation skills for a DevOps portfolio
 
-📚 Related Learning
+# 📚 Related Learning
 
 This repository corresponds to the module:“Introduction to DevOps”from the learning path:AZ‑400: Development for Enterprise DevOps# devops-foundation
